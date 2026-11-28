@@ -9,7 +9,7 @@ I build secure, scalable backend systems using **Python** and **FastAPI**, backe
 #### 🚀 Core Engineering Stack & Focus
 - **Backend Development:** Python, FastAPI, RESTful APIs, SQLAlchemy, Alembic
 - **Databases & Infrastructure:** PostgreSQL, Relational Database Design, Multi-tenant Architecture, Docker, Docker Compose, Git & GitHub
-- **Backend Security (Web Application Security:):** Implementing Security-by-Design directly in backend services — Authentication, Role-Based Access Control (RBAC), Multi-tenant Data Isolation, and Secure API Practices
+- **Web Application Security:** Implementing Security-by-Design directly in backend services — Authentication, Role-Based Access Control (RBAC), Multi-tenant Data Isolation, and Secure API Practices
 - **AI & Data Analytics:** Machine Learning, Pattern Recognition, Data Mining, Predictive Analytics
 - **Problem Solving & Fundamentals:** Algorithmic Problem Solving, Data Structures, OOP & Clean Code in C++ (*ProgrammingAdvices*)
 
